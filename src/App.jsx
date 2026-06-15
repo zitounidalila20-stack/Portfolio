@@ -478,20 +478,7 @@ export default function Portfolio() {
             </div>
           </AnimSection>
 
-          <AnimSection delay={400}>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "28px", paddingTop: "32px", borderTop: "1px solid rgba(99,102,241,0.12)" }}>
-              {[
-                { label: "Projects Built", value: "10+" },
-                { label: "Technologies", value: "12+" },
-                { label: "Years Learning", value: "3+" },
-              ].map((s) => (
-                <div key={s.label}>
-                  <p style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)", fontWeight: 900, color: "#F8FAFC", lineHeight: 1 }}>{s.value}</p>
-                  <p style={{ fontSize: "13px", color: "#475569", marginTop: "4px" }}>{s.label}</p>
-                </div>
-              ))}
-            </div>
-          </AnimSection>
+
         </div>
       </section>
 
