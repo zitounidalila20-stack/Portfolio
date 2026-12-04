@@ -2,10 +2,6 @@ import { Container } from './layout/Container';
 import { Button } from './ui/Button';
 import { ArrowRightIcon } from './ui/Icons';
 
-/**
- * Left-aligned, full-width hero section with subtle architectural grid,
- * availability indicator, oversized display typography, and intentional negative space.
- */
 export default function Hero({ onViewWork, onContact }) {
   const handleScrollLink = (event, targetId, callback) => {
     event.preventDefault();

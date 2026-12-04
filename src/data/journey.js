@@ -18,7 +18,7 @@ export const JOURNEY = [
       'Built production-inspired frontend interfaces, RESTful APIs, and Figma design systems.',
   },
   {
-    year: '2022',
+    year: '2023',
     type: 'edu',
     badge: 'Foundation',
     title: 'Web Development Foundations',
