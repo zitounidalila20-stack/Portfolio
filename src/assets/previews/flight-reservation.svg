@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Flight Reservation System web application preview">
+  <defs>
+    <linearGradient id="flight-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090F20" />
+      <stop offset="100%" stop-color="#0E1730" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#flight-bg)" />
+
+  <!-- Browser Frame -->
+  <rect x="70" y="54" width="1060" height="642" rx="18" fill="#080D1C" stroke="#1B2540" stroke-width="2" />
+  <rect x="70" y="54" width="1060" height="44" rx="18" fill="#0D1426" />
+  <rect x="70" y="82" width="1060" height="16" fill="#0D1426" />
+  <line x1="70" y1="98" x2="1130" y2="98" stroke="#1B2540" stroke-width="1.5" />
+
+  <circle cx="102" cy="76" r="6" fill="#334155" />
+  <circle cx="124" cy="76" r="6" fill="#334155" />
+  <circle cx="146" cy="76" r="6" fill="#334155" />
+  <rect x="440" y="65" width="320" height="22" rx="6" fill="#131C36" stroke="#1B2540" />
+  <text x="600" y="80" fill="#71819C" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">skyreserve.app — Flight Booking &amp; E-Ticketing</text>
+
+  <!-- Search Header Bar -->
+  <rect x="116" y="130" width="968" height="84" rx="14" fill="#0D1426" stroke="#1B2540" stroke-width="1.5" />
+  <text x="148" y="162" fill="#71819C" font-family="Inter, sans-serif" font-size="11" font-weight="600">ROUTE</text>
+  <text x="148" y="190" fill="#F7F8FC" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700">ALG (Algiers)  →  CDG (Paris)</text>
+  <line x1="510" y1="148" x2="510" y2="196" stroke="#1B2540" />
+  <text x="540" y="162" fill="#71819C" font-family="Inter, sans-serif" font-size="11" font-weight="600">PASSENGERS</text>
+  <text x="540" y="190" fill="#F7F8FC" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="600">2 Adults · Economy</text>
+  <rect x="900" y="150" width="156" height="44" rx="10" fill="#6865F5" />
+  <text x="978" y="177" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Search Flights</text>
+
+  <!-- Left panel: Flight list & Seat map -->
+  <rect x="116" y="238" width="600" height="414" rx="14" fill="#0D1426" stroke="#1B2540" stroke-width="1.5" />
+  <text x="148" y="276" fill="#F7F8FC" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700">Interactive Seat Selection</text>
+  <text x="148" y="298" fill="#71819C" font-family="Inter, sans-serif" font-size="12">Flight AH1004 · Airbus A330 · Real-time cabin availability</text>
+
+  <!-- Seat Grid -->
+  <g transform="translate(154, 330)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="56" y="0" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="140" y="0" width="44" height="44" rx="8" fill="#6865F5" />
+    <text x="162" y="27" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">12C</text>
+    <rect x="196" y="0" width="44" height="44" rx="8" fill="#6865F5" />
+    <text x="218" y="27" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">12D</text>
+    <rect x="280" y="0" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="336" y="0" width="44" height="44" rx="8" fill="#1E293B" />
+
+    <!-- Row 2 -->
+    <rect x="0" y="58" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="56" y="58" width="44" height="44" rx="8" fill="#1E293B" />
+    <rect x="140" y="58" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="196" y="58" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="280" y="58" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="336" y="58" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+
+    <!-- Row 3 -->
+    <rect x="0" y="116" width="44" height="44" rx="8" fill="#1E293B" />
+    <rect x="56" y="116" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="140" y="116" width="44" height="44" rx="8" fill="#1E293B" />
+    <rect x="196" y="116" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="280" y="116" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+    <rect x="336" y="116" width="44" height="44" rx="8" fill="#131C36" stroke="#1B2540" />
+
+    <!-- Legend -->
+    <rect x="0" y="194" width="14" height="14" rx="4" fill="#131C36" stroke="#1B2540" />
+    <text x="22" y="205" fill="#71819C" font-family="Inter, sans-serif" font-size="11">Available</text>
+    <rect x="110" y="194" width="14" height="14" rx="4" fill="#6865F5" />
+    <text x="132" y="205" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="11">Selected</text>
+    <rect x="218" y="194" width="14" height="14" rx="4" fill="#1E293B" />
+    <text x="240" y="205" fill="#71819C" font-family="Inter, sans-serif" font-size="11">Reserved</text>
+  </g>
+
+  <!-- Right panel: E-Ticket Summary -->
+  <rect x="742" y="238" width="342" height="414" rx="14" fill="#0D1426" stroke="#1B2540" stroke-width="1.5" />
+  <rect x="768" y="266" width="120" height="24" rx="12" fill="#35D6A0" fill-opacity="0.14" />
+  <text x="828" y="282" fill="#35D6A0" font-family="Inter, sans-serif" font-size="11" font-weight="600" text-anchor="middle">E-TICKET READY</text>
+  <text x="768" y="328" fill="#F7F8FC" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="700">Booking Summary</text>
+  <line x1="768" y1="350" x2="1058" y2="350" stroke="#1B2540" />
+  <text x="768" y="384" fill="#71819C" font-family="Inter, sans-serif" font-size="12">Departure</text>
+  <text x="1058" y="384" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="end">08:45 AM · ALG</text>
+  <text x="768" y="418" fill="#71819C" font-family="Inter, sans-serif" font-size="12">Arrival</text>
+  <text x="1058" y="418" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="end">11:15 AM · CDG</text>
+  <text x="768" y="452" fill="#71819C" font-family="Inter, sans-serif" font-size="12">Seats</text>
+  <text x="1058" y="452" fill="#6865F5" font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="end">12C, 12D</text>
+  <line x1="768" y1="484" x2="1058" y2="484" stroke="#1B2540" />
+  <text x="768" y="520" fill="#71819C" font-family="Inter, sans-serif" font-size="12">Confirmation</text>
+  <text x="1058" y="520" fill="#35D6A0" font-family="Inter, sans-serif" font-size="12" font-weight="600" text-anchor="end">PDF + Email Sent</text>
+  <rect x="768" y="576" width="290" height="44" rx="10" fill="#6865F5" />
+  <text x="913" y="603" fill="#F7F8FC" font-family="Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Download E-Ticket</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="generic-title generic-desc">
+  <title id="generic-title">Project preview — placeholder</title>
+  <desc id="generic-desc">Placeholder project preview. Replace with an actual project screenshot.</desc>
+  <defs>
+    <style>
+      .cls-frame { fill: none; stroke: #94a3b8; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .cls-line { fill: none; stroke: #cbd5e1; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .cls-text { fill: #94a3b8; font-family: Inter, sans-serif; font-size: 16px; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="100" y="180" width="600" height="360" rx="20" class="cls-frame" />
+  <rect x="140" y="220" width="120" height="28" rx="14" class="cls-line" />
+  <rect x="140" y="262" width="64" height="14" rx="7" class="cls-line" />
+  <rect x="300" y="262" width="160" height="14" rx="7" class="cls-line" />
+  <rect x="140" y="300" width="340" height="14" rx="7" class="cls-line" />
+  <rect x="460" y="220" width="200" height="180" rx="12" class="cls-line" />
+  <line x1="140" y1="350" x2="260" y2="350" class="cls-line" />
+  <line x1="140" y1="370" x2="200" y2="370" class="cls-line" />
+  <text x="400" y="540" class="cls-text">Project preview (placeholder)</text>
+</svg>
