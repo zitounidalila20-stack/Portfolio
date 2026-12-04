@@ -1,5 +1,5 @@
 import bunianPreview from '../assets/previews/bunian.png';
-import flightPreview from '../assets/previews/flight-reservation.svg';
+import flightPreview from '../assets/previews/flight-reservation.jpg';
 import ecommercePreview from '../assets/previews/e-commerce.png';
 import breastCancerPreview from '../assets/previews/breast-cancer.svg';
 import elFulkPreview from '../assets/previews/el-fulk.png';
